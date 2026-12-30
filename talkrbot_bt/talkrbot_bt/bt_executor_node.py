@@ -71,7 +71,8 @@ class BTExecutorNode(Node):
         for node in bt:
             tag = node.tag
             attrs = {k: v for k, v in node.attrib.items()}
-            step_desc = f"{tag}({', '.join([f"{k}='{v}'" for k, v in attrs.items()])})"
+            args = ', '.join(f"{k}='{v}'" for k, v in attrs.items())
+            step_desc = f"{tag}({args})"
 
             try:
                 ok, notes = self.execute_skill(tag, attrs)
