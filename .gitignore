@@ -57,3 +57,10 @@ images/
 data/
 output/
 logs/
+
+# ROS 2 / colcon output
+build/
+install/
+log/
+__pycache__/
+*.pyc
